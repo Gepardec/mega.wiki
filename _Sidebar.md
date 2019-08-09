@@ -1,3 +1,3 @@
-Hi!
-
-- [Home of Mega Wiki](Home-of-Mega-Wiki]
+* [Home](./)
+* [Projekt Setup](Home-of-Mega-Wiki)
+  * [Setup Minishift Development Environment](Setup-Minishift-Development-Environment)
