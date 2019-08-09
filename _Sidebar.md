@@ -1,4 +1,4 @@
 * [Home](./)
-* [Organisatorisches]
+* Organisatorisches
   * [Projekt Setup](Home-of-Mega-Wiki)
 *  [Glossar]
