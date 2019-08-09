@@ -2,7 +2,7 @@
 
 PO: Werner
 
-SM: @kwimmergit
+SM: Klemens
 
 Dev-Lead: Philipp
 
