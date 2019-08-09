@@ -12,4 +12,4 @@
 **User Story Map** Big Picture, grobe Priorisierung, Impact  
 **Github** für Codeversionierung, User Stories, Scrumboad und Wiki  
 **Google Calendar** für Terminabstimmungen  
-**Google Chat** für Informationsaustausch [>>](https://chat.google.com/room/AAAATNe7ptI)
+**Google Chat** für Informationsaustausch [LF-MEGA](https://chat.google.com/room/AAAATNe7ptI)
