@@ -1,4 +1,4 @@
-Projektteam:
+# Projektteam
 
 PO: Werner
 SM: Klemens
