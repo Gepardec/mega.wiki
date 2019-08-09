@@ -1,5 +1,5 @@
 * [Home](./)
 * Organisatorisches
   * [Übersicht](Übersicht)
-  * [Projekt Setup](Home-of-Mega-Wiki)
+  * [Projekt Setup](Projekt Setup)
 *  [Glossar](Glossar)
