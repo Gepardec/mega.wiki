@@ -1,5 +1,5 @@
 ## Willkommen beim Projekt MEGA 
-Monatsende geiler Abschlus
+Monatsende geiler Abschluss
  
 Monatsende gut automatisiert
 
