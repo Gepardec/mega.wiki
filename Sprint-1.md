@@ -1,4 +1,4 @@
-## 13.08.2019 - Sprint 1
+### 13.08.2019
 ### Organisatorisches
 Github als Ticketsystem und Wiki  
 Entwicklung mit Angular, UI Bibliothek Angular Material  
