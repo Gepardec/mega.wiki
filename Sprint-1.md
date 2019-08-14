@@ -6,5 +6,9 @@ Entwicklung mit Angular, UI Bibliothek Angular Material
 DEV: Hat sich auf Technologie geeinigt und setzt in einem weiteren Termin die Umgebungen auf
 UXD: Hat ersten Proto in Adobe Xd erstellt
 ### Retro
-Technologie: cool, neues ausprobieren  
-Team
+Technologie: Cool, neues ausprobieren  
+Team: Vielseitig, leider keine Frauen  
+Kommunikation: besser persönlich als Virtuell, weekly (eig. daily) am Freitag  
+Zeitmanagement: Wenig Zeit vorhanden, d.h. auf Flow und Effizienz achten
+### Planning 1 + 2
+siehe Tickets unter Issues
