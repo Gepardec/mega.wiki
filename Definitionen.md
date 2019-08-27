@@ -1,0 +1,1 @@
+**Aktiver Mitarbeiter**: Beschäftigungszeitraum ist laufend. 
