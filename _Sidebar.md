@@ -10,4 +10,5 @@
 * ZEP-Infos
   * [Definitionen](Definitionen)
   * [Rechte](Rechte)
+  * [Zeiten freigeben](Zeiten freigeben)
 *  [Glossar](Glossar)
