@@ -7,5 +7,6 @@
 * Protokolle
   * [Kickoff](Kickoff)
   * [Sprint 1](Sprint-1)
-* [ZEP-Infos](ZEP-Infos)
+* ZEP-Infos
+  * [Rechte](Rechte)
 *  [Glossar](Glossar)
