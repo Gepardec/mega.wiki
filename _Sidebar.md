@@ -8,5 +8,6 @@
   * [Kickoff](Kickoff)
   * [Sprint 1](Sprint-1)
 * ZEP-Infos
+  * [Definitionen](Definitionen)
   * [Rechte](Rechte)
 *  [Glossar](Glossar)
