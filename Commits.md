@@ -1,3 +1,3 @@
 # Commits
 
-Commits are only allowd to feature-branches (see [Branch])
+Commits are only allowd to feature-branches (see )
