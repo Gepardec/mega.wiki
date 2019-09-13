@@ -8,6 +8,9 @@
   * [Kickoff](Kickoff)
   * [Sprint 1](Sprint-1)
 * Development
+  * [Branches](Branches)
+  * [Commits](Commits)
+  * [Pull-Requests](Pull-Requests)
   * [DoD](DoD)
 * ZEP-Infos
   * [Definitionen](Definitionen)
