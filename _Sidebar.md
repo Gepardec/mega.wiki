@@ -5,8 +5,8 @@
   * [Prototyp Adobe Xd](Prototyp-Adobe-Xd)
   * [Projekt Setup](Projekt-Setup)
 * Protokolle
-  * [Kickoff](Kickoff)
-  * [Sprint 1 - ](Sprint-1)
+  * [Kickoff  - 09.08.2019](Kickoff)
+  * [Sprint 1 - 13.08.2019](Sprint-1)
   * [Sprint 2 - 18.09.2019](Sprint-2)
 * Development
   * [Branches](Branches)
