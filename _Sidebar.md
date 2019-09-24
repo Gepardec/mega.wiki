@@ -7,6 +7,7 @@
 * Protokolle
   * [Kickoff](Kickoff)
   * [Sprint 1](Sprint-1)
+  * [Sprint 2](Sprint-2)
 * Development
   * [Branches](Branches)
   * [Commits](Commits)
