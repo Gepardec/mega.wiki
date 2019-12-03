@@ -10,4 +10,3 @@ Stand wie nach MEGA Camp
 Stand wie nach MEGA Camp
 
 ### Planning 1 + 2  
-siehe Tickets unter Issues
