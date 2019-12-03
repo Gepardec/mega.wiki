@@ -8,7 +8,7 @@
   * [Kickoff  - 09.08.2019](Kickoff)
   * [Sprint 1 - 13.08.2019](Sprint-1)
   * [Sprint 2 - 18.09.2019](Sprint-2)
-  * [Sprint 3 - 16.10.2019](Sprint-3)
+  * [Sprint 3 - 04.11.2019](Sprint-3)
 * Development
   * [Branches](Branches)
   * [Commits](Commits)
