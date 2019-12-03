@@ -11,3 +11,4 @@ Stand wie nach MEGA Camp
 
 ### Planning 1 + 2  
 https://drive.google.com/open?id=1cjqsEhmuBn5LHcRG3R1spScKKOgagdgO
+![](https://github.com/Gepardec/mega/blob/develop/MEGAschedule_ab29-11-2019.jpg)
