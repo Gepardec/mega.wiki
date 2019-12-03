@@ -1,4 +1,4 @@
-### 29.11.2019 - MEGA Camp
+### 29.11.2019
 ### Organisatorisches
 Teilnehmer: Werner Bruckmüller, Mario Brandmüller, Thomas Herzog, Philipp Wurm, Klemens Wimmer
 Weitere Termine: Sprintwechsel: 19.12.2019
