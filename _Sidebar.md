@@ -4,6 +4,7 @@
   * [User Story Map](User-Story-Map)
   * [Prototyp Adobe Xd](Prototyp-Adobe-Xd)
   * [Projekt Setup](Projekt-Setup)
+  * [Projekt Learnings](Learnings)
 * Protokolle
   * [Kickoff  - 09.08.2019](Kickoff)
   * [Sprint 1 - 13.08.2019](Sprint-1)
