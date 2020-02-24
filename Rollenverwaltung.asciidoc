@@ -1,5 +1,1 @@
-= Mega V2 Rollenverwaltung
-
-== Keycloak
-
-== Stateless
+https://github.com/Gepardec/mega/blob/develop/docs/rollenverwaltung.adoc
