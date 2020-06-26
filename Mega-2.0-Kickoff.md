@@ -27,3 +27,4 @@ Thomas
 * Ziele & Visionen
   * Planning - erste User Stories erarbeiten
   * Neue technische Randbedingungen?
+  * Technologien, die wir im Zuge des Projekts ausprobieren wollen?
