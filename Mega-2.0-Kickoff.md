@@ -16,6 +16,9 @@ Thomas
     * Brauchen wir & wer wird DEV Lead?
     * Wie viel Zeit können wir in MEGA investieren?
     * Zeitplan
+  * Rollen im Team
+    * Werner - PO
+    * Stefan - SM / RE-Coach
 * Bootcamp
   * Terminvorschlag 16./17.7.
 
