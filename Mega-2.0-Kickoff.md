@@ -1,11 +1,12 @@
 # Mega 2.0 Team
-Werner
-Stefan
-Robin
-Rainer
-Christoph R
-Julian
-Thomas
+|Werner|Product Owner|
+|Stefan|Scrum Master / RE-Coach|
+|Robin||
+|Rainer||
+|Christoph R||
+|Julian||
+|Thomas||
+||UXM|
 
 # Agenda
 * Organisation in Phase 2
