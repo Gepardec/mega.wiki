@@ -13,7 +13,7 @@ Thomas
   * Welche Meetings halten wir ab?
   * DoR & DoD
   * Wie arbeiten wir? 
-    * Brauchen wir & wer wird DEV lead?
+    * Brauchen wir & wer wird DEV Lead?
     * Wie viel Zeit können wir in MEGA investieren?
     * Zeitplan
 
