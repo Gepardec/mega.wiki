@@ -16,6 +16,8 @@ Thomas
     * Brauchen wir & wer wird DEV Lead?
     * Wie viel Zeit können wir in MEGA investieren?
     * Zeitplan
+* Bootcamp
+  * Terminvorschlag 16./17.7.
 
 * Ziele & Visionen
   * Planning - erste User Stories erarbeiten
