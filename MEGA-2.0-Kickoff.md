@@ -16,6 +16,7 @@ Thomas
     * Retros (Intervall / bei Bedarf?)
     * dailies/weeklies
   * DoR & DoD
+    * [DOR](DOR)  
     * [DOD](DOD)
   * Wie arbeiten wir? 
     * do we need and who wants to be DEV lead
