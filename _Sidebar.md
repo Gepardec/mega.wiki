@@ -12,7 +12,7 @@
   * [Sprint 3 - 15.11.2019](Sprint-3)
   * [Sprint 4 - 29.11.2019](Sprint-4)
   * [Sprint 5 - 19.12.2019](Sprint-5)
-  * [Mega 2.0 Kickoff](Kickoff)
+  * [MEGA 2.0 Kickoff]()
 * Development
   * [Branches](Branches)
   * [Commits](Commits)
