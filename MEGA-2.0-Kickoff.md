@@ -6,12 +6,12 @@
 * Christoph R
 * Julian
 * Thomas
-* @sthausmann
 
 # Agenda
 * Vision, Ziele & Rahmenbedingungen
-* Organisation bei MEGA 2.0
-  * Kanban statt Scrum
+* MEGA 2.0 Organisation
+  * Kanban instead of SCRUM (what changes)
+  * GitHub does not know WIPs - how do we organize 
   * Welche Meetings halten wir ab?
     * reviews (what intervals?)
     * retrospectives (in intervals or only when needed?)
@@ -21,6 +21,7 @@
     * [DOD](DOD)
   * how do we want to work in this project? 
     * do we need and who wants to be DEV lead?
+    * do we need and who defines coding guidelines?
     * how much time can everybody dedicate to the project?
     * How do we organize our work time? More camps? Indiviuals work in their own?
     * do we have any meaningful tasks for our interns?
