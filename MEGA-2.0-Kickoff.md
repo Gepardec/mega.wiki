@@ -24,6 +24,7 @@ Thomas
     * How do we organize our work time? More camps? Indiviual work?
     * do we have any meaningful tasks for our interns?
     * schedule
+      * end of project **TBD**
   * roles in our team
     * Werner - PO
     * Stefan - SM / RE-Coach
