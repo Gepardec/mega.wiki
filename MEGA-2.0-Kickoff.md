@@ -12,7 +12,11 @@ Thomas
 * Organisation bei MEGA 2.0
   * Kanban statt Scrum
   * Welche Meetings halten wir ab?
+    * Reviews (Intervall?)
+    * Retros (Intervall / bei Bedarf?)
+    * dailies/weeklies
   * DoR & DoD
+    * [DOD](DOD)
   * Wie arbeiten wir? 
     * do we need and who wants to be DEV lead
     * how much time can everybody dedicate to the project?
