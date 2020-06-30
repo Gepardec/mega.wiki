@@ -8,7 +8,8 @@ Julian
 Thomas
 
 # Agenda
-* Organisation in Phase 2
+* Vision, Ziele & Rahmenbedingungen
+* Organisation bei MEGA 2.0
   * Kanban statt Scrum
   * Welche Meetings halten wir ab?
   * DoR & DoD
@@ -24,7 +25,7 @@ Thomas
 * Bootcamp
   * Terminvorschlag 16./17.7.
 
-* Ziele & Visionen
+* Refinement
   * Planning - erste User Stories erarbeiten
   * Neue technische Randbedingungen?
   * Technologien, die wir im Zuge des Projekts ausprobieren wollen?
