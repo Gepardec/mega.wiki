@@ -14,16 +14,17 @@ Thomas
   * Welche Meetings halten wir ab?
   * DoR & DoD
   * Wie arbeiten wir? 
-    * Brauchen wir & wer wird DEV Lead?
-    * Wie viel Zeit können wir in MEGA investieren?
-    * haben wir Aufgaben für Praktikanten?
-    * Zeitplan
-  * Rollen im Team
+    * do we need and who wants to be DEV lead
+    * how much time can everybody dedicate to the project?
+    * How do we organize our work time? More camps? Indiviual work?
+    * do we have any meaningful tasks for our interns?
+    * schedule
+  * roles in our team
     * Werner - PO
     * Stefan - SM / RE-Coach
     * UXD?
 * Bootcamp
-  * Terminvorschlag 16./17.7.
+  * first bootcamp is set for July 16./17.
 
 * Refinement
   * Planning - erste User Stories erarbeiten
