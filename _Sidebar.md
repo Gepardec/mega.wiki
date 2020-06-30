@@ -17,6 +17,7 @@
   * [Branches](Branches)
   * [Commits](Commits)
   * [Pull-Requests](Pull-Requests)
+  * [DoR](DoR)
   * [DoD](DoD)
 * ZEP-Infos
   * [Definitionen](Definitionen)
