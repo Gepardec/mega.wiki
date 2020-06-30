@@ -5,6 +5,7 @@
   * [Prototyp Adobe Xd](Prototyp-Adobe-Xd)
   * [Projekt Setup](Projekt-Setup)
   * [Projekt Learnings](Learnings)
+* [MEGA 2.0](Mega-2.0)
 * Protokolle
   * [Kickoff  - 09.08.2019](Kickoff)
   * [Sprint 1 - 13.08.2019](Sprint-1)
