@@ -1,30 +1,32 @@
 # Mega 2.0 Team
-Werner
-Stefan
-Robin
-Rainer
-Christoph R
-Julian
-Thomas
+* Werner
+* Stefan
+* Robin
+* Rainer
+* Christoph R
+* Julian
+* Thomas
+* @sthausmann
 
 # Agenda
 * Vision, Ziele & Rahmenbedingungen
 * Organisation bei MEGA 2.0
   * Kanban statt Scrum
   * Welche Meetings halten wir ab?
-    * Reviews (Intervall?)
-    * Retros (Intervall / bei Bedarf?)
+    * reviews (what intervals?)
+    * retrospectives (in intervals or only when needed?)
     * dailies/weeklies
   * DoR & DoD
     * [DOR](DOR)  
     * [DOD](DOD)
-  * Wie arbeiten wir? 
-    * do we need and who wants to be DEV lead
+  * how do we want to work in this project? 
+    * do we need and who wants to be DEV lead?
     * how much time can everybody dedicate to the project?
-    * How do we organize our work time? More camps? Indiviual work?
+    * How do we organize our work time? More camps? Indiviuals work in their own?
     * do we have any meaningful tasks for our interns?
     * schedule
-      * end of project **TBD**
+      * do we want to work independent or hold more camps?
+      * end of project date **TBD** (12/20)
   * roles in our team
     * Werner - PO
     * Stefan - SM / RE-Coach
