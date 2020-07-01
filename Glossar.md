@@ -1,13 +1,13 @@
 ## Abkürzungen Akteure
 
-|Abkürzung|Begriff|Erklärung|
-|--|--|--|
-||User|Alle menschlichen Akteure| 
-|MA||Mitarbeiter, Mitarbeiterinnen|
-|PL||Projektleiter, Projektleiterinnen|
-|OM||Office Management| 
-|CO||Controlling|
-|GF||Geschäftsführung|
+|Abkürzung|EN|Begriff|Erklärung|
+|--|--|--|--|
+||User|User|Alle menschlichen Akteure| 
+|MA|*EM*ployee||Mitarbeiter, Mitarbeiterinnen|
+|PL|*P*roject*M*anager||Projektleiter, Projektleiterinnen|
+|OM|OM||Office Management| 
+|CO|CO||Controlling|
+|GF|*M*a*N*agement||Geschäftsführung|
 
 
 ## Abkürzungen
