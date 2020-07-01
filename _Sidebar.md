@@ -6,6 +6,8 @@
   * [Projekt Setup](Projekt-Setup)
   * [Projekt Learnings](Learnings)
 * [MEGA 2.0](Mega-2.0)
+  * [Kontext](MEGA-2.0-Kontext)
+  * [Stakeholder](MEGA-2.0-Stakeholder)
   * [Rahmenbedingungen](Mega-2.0-Rahmenbedingungen) 
 * Protokolle
   * [Kickoff  - 09.08.2019](Kickoff)
