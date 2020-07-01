@@ -3,17 +3,17 @@
 |Abkürzung|EN|Begriff|Erklärung|
 |--|--|--|--|
 ||User|User|Alle menschlichen Akteure| 
-|MA|*EM*ployee||Mitarbeiter, Mitarbeiterinnen|
-|PL|*P*roject*M*anager||Projektleiter, Projektleiterinnen|
+|MA|**EM**ployee||Mitarbeiter, Mitarbeiterinnen|
+|PL|**P**roject**M**anager||Projektleiter, Projektleiterinnen|
 |OM|OM||Office Management| 
 |CO|CO||Controlling|
-|GF|*M*a*N*agement||Geschäftsführung|
+|GF|**M**a**N**agement||Geschäftsführung|
 
 
 ## Abkürzungen
-|Abkürzung|Begriff|Erklärung|
-|--|--|--|
-|ZEP||Bei Gepardec genutztes Zeiterfassungssystem|
-||MEGA|Neu zu entwickelnde Applikation|
-||Zeitabrechnung|'oberer Teil' des Excel Sheets; Erfassung der Arbeitszeiten der MA|
-||Projektabrechnung|'unterer Teil' des Excel Sheets; Abrechnung der Projekte durch PL|
+|Abkürzung|EN|Begriff|Erklärung|
+|--|--|--|--|
+|ZEP|||Bei Gepardec genutztes Zeiterfassungssystem|
+||MEGA||Neu zu entwickelnde Applikation|
+||Zeitabrechnung||'oberer Teil' des Excel Sheets; Erfassung der Arbeitszeiten der MA|
+||Projektabrechnung||'unterer Teil' des Excel Sheets; Abrechnung der Projekte durch PL|
