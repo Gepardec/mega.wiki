@@ -8,11 +8,13 @@
 * Thomas
 
 # Agenda
-* Vision, Ziele & Rahmenbedingungen
+* Vision, Aims & Constraints
 * MEGA 2.0 Organisation
   * Kanban instead of SCRUM (what changes)
-  * GitHub does not know WIPs - how do we organize 
-  * Welche Meetings halten wir ab?
+  * Tooling
+    * GitHub does neither contain WIPs nor Epics/Features and the status workflow is flaky
+    * Alternatives: GitLab; Codegiant; Atlassian
+  * What meetings do we want to hold?
     * reviews (what intervals?)
     * retrospectives (in intervals or only when needed?)
     * dailies/weeklies
@@ -34,8 +36,6 @@
     * UXD?
 * Bootcamp
   * first bootcamp is set for July 16./17.
-
 * Refinement
-  * Planning - erste User Stories erarbeiten
-  * Neue technische Randbedingungen?
-  * Technologien, die wir im Zuge des Projekts ausprobieren wollen?
+  * Planning - ready the first few User Stories for work
+  * are there any new technical constraints? db, APIs, ...
