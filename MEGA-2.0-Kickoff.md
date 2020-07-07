@@ -14,7 +14,6 @@
   * commitment
     * how much time can everybody dedicate to the project? 
       * 20 weeks -> 110 hrs (excluding illnesses, holidays, other LF projects)
-    
   * Tooling
     * GitHub does neither contain WIPs nor Epics/Features and the status workflow is flaky
     * Alternatives: GitLab; Codegiant; Atlassian
@@ -39,5 +38,6 @@
 * Bootcamp
   * first bootcamp is set for July 16./17.
 * Refinement
-  * Planning - ready the first few User Stories for work
+  * Do we remedy the media break first and then refine the single steps?
+  * Planning - prepare the first few User Stories for work
   * are there any new technical constraints? db, APIs, ...
