@@ -16,7 +16,7 @@
       * 20 weeks -> 110 hrs (excluding illnesses, holidays, other LF projects)
   * Tooling
     * GitHub does neither contain WIPs nor Epics/Features and the status workflow is flaky
-    * Alternatives: GitLab; Codegiant; Atlassian
+    * Alternatives: GitLab; Codegiant; Atlassian; Zube
   * What meetings do we want to hold?
     * reviews (what intervals?)
     * retrospectives (in intervals or only when needed?)
