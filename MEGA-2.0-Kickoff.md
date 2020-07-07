@@ -11,6 +11,10 @@
 * Vision, Aims & Constraints
 * MEGA 2.0 Organisation
   * Kanban instead of SCRUM (what changes)
+  * commitment
+    * how much time can everybody dedicate to the project? 
+      * 20 weeks -> 110 hrs (excluding illnesses, holidays, other LF projects)
+    
   * Tooling
     * GitHub does neither contain WIPs nor Epics/Features and the status workflow is flaky
     * Alternatives: GitLab; Codegiant; Atlassian
@@ -22,14 +26,12 @@
     * [DOR](DOR)  
     * [DOD](DOD)
   * how do we want to work in this project? 
+    * How do we organize our work time? More camps? Indiviuals work on their own?
     * do we need and who wants to be DEV lead?
     * do we need and who defines coding guidelines?
-    * how much time can everybody dedicate to the project?
-    * How do we organize our work time? More camps? Indiviuals work in their own?
-    * do we have any meaningful tasks for our interns?
     * schedule
-      * do we want to work independent or hold more camps?
-      * end of project date **TBD** (12/20)
+      * start of project date: 10.07.2020
+      * end of project date: 04.12.2020
   * roles in our team
     * Werner - PO
     * Stefan - SM / RE-Coach
