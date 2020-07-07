@@ -1,3 +1,3 @@
 # Definition of Ready
 
-* DEVs sagen 'OK'
+* DEVs give their 'OK' - they have understood all the requirements
