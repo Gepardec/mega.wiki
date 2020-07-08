@@ -6,6 +6,7 @@
 * Christoph R
 * Julian
 * Thomas
+* Mario A.
 
 # Agenda
 * Vision, Aims & Constraints
