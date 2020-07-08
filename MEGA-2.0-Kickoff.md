@@ -10,13 +10,15 @@
 
 # Agenda
 * Vision, Aims & Constraints
+  * Constraints
+    * Tooling
+      * GitHub (does not contain WIPs -> SM checks WIP Limits)
 * MEGA 2.0 Organisation
   * Kanban instead of SCRUM (what changes)
   * commitment
     * how much time can everybody dedicate to the project? 
       * 20 weeks -> 110 hrs (excluding illnesses, holidays, other LF projects)
-  * Tooling
-    * GitHub does neither contain WIPs nor Epics/Features and the status workflow is flaky
+
     * Alternatives: GitLab; Codegiant; Atlassian; Zube
   * What meetings do we want to hold?
     * reviews (what intervals?)
