@@ -14,7 +14,9 @@
     * Tooling
       * GitHub (does not contain WIPs -> SM checks WIP Limits)
 * MEGA 2.0 Organisation
-  * Kanban instead of SCRUM (what changes)
+  * Kanban instead of SCRUM
+    * no sprint commitments - you finish an issue; you pull the next one from the backlog
+    * we estimate stories nonetheless (to get to a common understanding of the issue)
   * commitment
     * how much time can everybody dedicate to the project? 
       * 20 weeks -> 110 hrs (excluding illnesses, holidays, other LF projects)
