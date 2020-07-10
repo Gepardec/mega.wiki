@@ -9,6 +9,12 @@
 |CO|CO||Controlling|
 |GF|**M**a**N**agement||Geschäftsführung|
 
+## Status'
+|Abkürzung|Begriff|alter Begriff|Erklärung|
+|--|--|--|--|
+|EC1|Employee Check 1|Status Spalte D|Status der Zeitabrechnung des MA (1.AT)|
+
+
 
 ## Abkürzungen
 |Abkürzung|EN|Begriff|Erklärung|
