@@ -5,8 +5,8 @@
 ||User|User|Alle menschlichen Akteure| 
 |MA|**EM**ployee||Mitarbeiter, Mitarbeiterinnen|
 |PL|**P**roject**M**anager||Projektleiter, Projektleiterinnen|
-|OM|OM||Office Management| 
-|CO|CO||Controlling|
+|OM|**O**ffice **M**anagement||Office Management| 
+|CO|**CO**ntrolling||Controlling|
 |GF|**M**a**N**agement||Geschäftsführung|
 
 ## Status'
