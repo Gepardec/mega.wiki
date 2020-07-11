@@ -29,6 +29,6 @@
 |Abkürzung|EN|Begriff|Erklärung|
 |--|--|--|--|
 |ZEP|||Bei Gepardec genutztes Zeiterfassungssystem|
-||MEGA||Neu zu entwickelnde Applikation|
+|MEGA|||Neu zu entwickelnde Applikation|
 ||Time Tracking|Zeitabrechnung|'oberer Teil' des Excel Sheets; Erfassung der Arbeitszeiten der MA|
-|||Projektabrechnung|'unterer Teil' des Excel Sheets; Abrechnung der Projekte durch PL|
+||Project Billing|Projektabrechnung|'unterer Teil' des Excel Sheets; Abrechnung der Projekte durch PL|
