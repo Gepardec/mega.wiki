@@ -25,11 +25,10 @@
 |OMC3|Office Management Check 3|Status Spalte P|TBD (Evelyn)|
 ### Statustypen
 |Status|EN|Erklärung|
-|--|--|--|--|
+|--|--|--|
 |offen|open|Offen|
 |in Arbeit|pending|in Arbeit|
-|fertig|done|Fertig
-|
+|fertig|done|Fertig|
 ## Abkürzungen
 |Abkürzung|EN|Begriff|Erklärung|
 |--|--|--|--|
