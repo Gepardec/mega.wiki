@@ -30,5 +30,5 @@
 |--|--|--|--|
 |ZEP|||Bei Gepardec genutztes Zeiterfassungssystem|
 ||MEGA||Neu zu entwickelnde Applikation|
-||Zeitabrechnung||'oberer Teil' des Excel Sheets; Erfassung der Arbeitszeiten der MA|
-||Projektabrechnung||'unterer Teil' des Excel Sheets; Abrechnung der Projekte durch PL|
+||Time Tracking|Zeitabrechnung|'oberer Teil' des Excel Sheets; Erfassung der Arbeitszeiten der MA|
+|||Projektabrechnung|'unterer Teil' des Excel Sheets; Abrechnung der Projekte durch PL|
