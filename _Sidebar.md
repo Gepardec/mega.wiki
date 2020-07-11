@@ -17,6 +17,7 @@
   * [Sprint 4 - 29.11.2019](Sprint-4)
   * [Sprint 5 - 19.12.2019](Sprint-5)
   * [MEGA 2.0 Kickoff](Mega-2.0-Kickoff)
+  * [Bootcamp 07/20](Bootcamp-07-20)
 * Development
   * [Branches](Branches)
   * [Commits](Commits)
