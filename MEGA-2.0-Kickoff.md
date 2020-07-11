@@ -46,3 +46,6 @@
   * Do we remedy the media break first and then refine the single steps?
   * Planning - prepare the first few User Stories for work
   * are there any new technical constraints? db, APIs, ...
+
+#Decisions
+ [MEGA Kickoff](Bootcamp-07-20)
