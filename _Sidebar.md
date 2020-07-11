@@ -24,8 +24,9 @@
   * [Pull-Requests](Pull-Requests)
   * [DoR](DoR)
   * [DoD](DoD)
-* ZEP-Infos
-  * [Definitionen](Definitionen)
-  * [Rechte](Rechte)
-  * [Zeiten freigeben](Zeiten-freigeben) 
-*  [Glossar](Glossar)
+* Context
+  * ZEP
+    * [Definitionen](Definitionen)
+    * [Rechte](Rechte)
+    * [Zeiten freigeben](Zeiten-freigeben) 
+*  [Glossary](Glossar)
