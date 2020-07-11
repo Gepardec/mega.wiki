@@ -12,8 +12,17 @@
 ## Status'
 |Abkürzung|Begriff|alter Begriff|Erklärung|
 |--|--|--|--|
-|EC1|Employee Check 1|Status Spalte D|Status der Zeitabrechnung des MA (1.AT)|
-
+|EMC1|Employee Check 1|Status Spalte D|Status der Zeitabrechnung des MA (1.AT)|
+|OMC1|Office Management Check 1|Status Spalte F|Kontrolle MA Zeitabrechnung|
+|OMC2|Office Management Check 2|Status Spalte G|TBD (Evelyn)|
+|PMC1|Project Manager Check 1|Status Spalte I|TBD (Werner)|
+|PMC2|Project Manager Check 2|Status Spalte J|TBD (Werner)|
+|PMC3|Project Manager Check 3|Status Spalte K|TBD (Werner)|
+|PMC4|Project Manager Check 4|Status Spalte L|TBD (Werner)|
+|PMC5|Project Manager Check 5|Status Spalte M|TBD (Werner)|
+|PMC6|Project Manager Check 6|Status Spalte N|TBD (Werner)|
+|EMC2|Employee Check 2|Status Spalte O|Noch relevant? TBD (Evelyn)|
+|OMC3|Office Management Check 3|Status Spalte P|TBD (Evelyn)|
 
 
 ## Abkürzungen
