@@ -24,7 +24,12 @@
 |EMC2|Employee Check 2|Status Spalte O|Noch relevant? TBD (Evelyn)|
 |OMC3|Office Management Check 3|Status Spalte P|TBD (Evelyn)|
 
-
+|Status|EN|Erklärung|
+|--|--|--|--|
+|offen|open|Offen|
+|in Arbeit|pending|in Arbeit|
+|fertig|done|Fertig
+|
 ## Abkürzungen
 |Abkürzung|EN|Begriff|Erklärung|
 |--|--|--|--|
