@@ -8,7 +8,7 @@
 
    Ensure the branch is built an deploy the application to the staging environment
  
-3. **_Define the new next version in the _pom.xml_ on the main branch_ **
+3. **_Define the new next version in the _pom.xml_ on the main branch_**
 
    From now we work on the main branch for the next release
 
@@ -22,7 +22,7 @@
    
    It will be reviewed and merged by a maintainer to the release/* branch the fix is for
 
-3.** _Delete the branch_**
+3. **_Delete the branch_**
 
    Don't leave garbage behind
 
