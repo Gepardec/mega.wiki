@@ -35,3 +35,7 @@
 2. _Tag_
 
    Create a tag of the commit we want to release and name it like _v1.0_. The version is part of the release branch name.
+
+3. _Delete branch_
+
+   Again, don't lave garbage behind
