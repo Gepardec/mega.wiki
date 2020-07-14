@@ -1,14 +1,16 @@
 # Branches
 
-The repository structure is seperated into following base branches:
-* master - releases are created from master branch
-* develop - current developing branchs (**pushes directly to develop-branch are prohibited!**)
+The repository structure is separated into following base branches:
+* master    - Contains only released commits _(protected)_
+* develop   - The main branch we merge features to _(protected)_
+* feature/* - A feature branch holding the changes for a new feature
+* release/* - A release branch where we only commit fixes occurring during acceptance tests
 
 ## Developing new features
 
-For every issue/ticket/feature a new feature branch is required.
+All new features are developed on a feature branch which gets reintegrates to the main branch via a Merge/Pull Request
 
-### Naming conventions
+## Naming conventions
 
 Every feature-branch name starts with _feature/_ and thereafter a branch name, seperated by dashes.
 
