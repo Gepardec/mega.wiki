@@ -39,3 +39,8 @@
 3. **_Delete branch_**
 
    Again, don't lave garbage behind
+
+# No Go's
+
+Never add feature to an existing release branch, here we only perform fixes nothing else.
+
