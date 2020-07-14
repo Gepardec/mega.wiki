@@ -12,7 +12,7 @@
 
    From now we work on the main branch for the next release
 
-# _Fix on release branch_
+# Fix for a release branch
 
 1. _Create branch fix/*_
 
