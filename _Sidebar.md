@@ -24,6 +24,7 @@
   * [Pull-Requests](Pull-Requests)
   * [DoR](DoR)
   * [DoD](DoD)
+  * [Release Workflow](Release Workflow)
 * Context
   * ZEP
     * [Definitionen](Definitionen)
