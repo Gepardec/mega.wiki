@@ -1,3 +1,6 @@
 # Agenda
 * Story Grooming
-* Status 'TEST'
+  * #142
+  * #116
+  * #117
+* Status of technical stories
