@@ -9,6 +9,7 @@
   * [Kontext](MEGA-2.0-Kontext)
   * [Stakeholder](MEGA-2.0-Stakeholder)
   * [Rahmenbedingungen](Mega-2.0-Rahmenbedingungen) 
+  * [Team Process](Process)
 * Meetings & Meeting Notes
   * [Kickoff  - 09.08.2019](Kickoff)
   * [Sprint 1 - 13.08.2019](Sprint-1)
