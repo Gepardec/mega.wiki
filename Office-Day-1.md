@@ -1,6 +1,5 @@
 # Agenda
 * Story Grooming
   * #142
-  * #116
-  * #117
+  * TBD
 * Status of technical stories
