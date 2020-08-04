@@ -13,7 +13,7 @@
 ## Status'
 |Abkürzung|Begriff|alter Begriff|Erklärung|
 |--|--|--|--|
-|EMC1|Employee Check 1|Status Spalte D|Status der Zeitabrechnung des MA (1.AT)|
+|EMC1|Employee Check 1|Status Spalte D|Status der Zeitabrechnung des MA|
 |OMC1|Office Management Check 1|Status Spalte F|Kontrolle Zeitabrechnung fakturierbare Stunden|
 |OMC2|Office Management Check 2|Status Spalte G|Kontrolle Zeitabrechnung nicht-fakturierbare Stunden|
 |PMC1|Project Manager Check 1|Status Spalte I|TBD (Werner)|
