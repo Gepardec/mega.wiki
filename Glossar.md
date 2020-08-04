@@ -14,8 +14,8 @@
 |Abkürzung|Begriff|alter Begriff|Erklärung|
 |--|--|--|--|
 |EMC1|Employee Check 1|Status Spalte D|Status der Zeitabrechnung des MA (1.AT)|
-|OMC1|Office Management Check 1|Status Spalte F|Kontrolle MA Zeitabrechnung|
-|OMC2|Office Management Check 2|Status Spalte G|TBD (Evelyn)|
+|OMC1|Office Management Check 1|Status Spalte F|Kontrolle Zeitabrechnung fakturierbare Stunden|
+|OMC2|Office Management Check 2|Status Spalte G|Kontrolle Zeitabrechnung nicht-fakturierbare Stunden|
 |PMC1|Project Manager Check 1|Status Spalte I|TBD (Werner)|
 |PMC2|Project Manager Check 2|Status Spalte J|TBD (Werner)|
 |PMC3|Project Manager Check 3|Status Spalte K|TBD (Werner)|
