@@ -8,6 +8,7 @@
 |OM|**O**ffice **M**anagement||Office Management| 
 |CO|**CO**ntrolling||Controlling|
 |GF|**M**a**N**agement||Geschäftsführung|
+|ADM|**A**D**M**inistrator||Administrator|
 
 ## Status'
 |Abkürzung|Begriff|alter Begriff|Erklärung|
