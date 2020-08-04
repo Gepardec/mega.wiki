@@ -1,5 +1,5 @@
 * [Home](./)
-* Organisatorisches
+* Organisation
   * [Übersicht](Übersicht)
   * [User Story Map](User-Story-Map)
   * [Prototyp Adobe Xd](Prototyp-Adobe-Xd)
