@@ -1,6 +1,6 @@
 # Definition Of Done
 
-To move a ticket from 'development' to 'review in progress' the following conditions must be fulfilled:
+To move a ticket from 'development' to 'approved for TEST' the following conditions have to be met:
 
 - the implementation is complete
 - Documentation (e.g. Swagger, JavaDoc, WIKI, ...) is done for all created and changed resources
