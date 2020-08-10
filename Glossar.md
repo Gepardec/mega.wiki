@@ -30,10 +30,11 @@
 |offen|open|Offen|
 |in Arbeit|pending|in Arbeit|
 |fertig|done|Fertig|
-## Abkürzungen
+## Begriffe
 |Abkürzung|EN|Begriff|Erklärung|
 |--|--|--|--|
 |ZEP|||Bei Gepardec genutztes Zeiterfassungssystem|
 |MEGA|||Neu zu entwickelnde Applikation|
 ||Time Tracking|Zeitabrechnung|'oberer Teil' des Excel Sheets; Erfassung der Arbeitszeiten der MA|
 ||Project Billing|Projektabrechnung|'unterer Teil' des Excel Sheets; Abrechnung der Projekte durch PL|
+||current billing month|aktueller Abrechnungsmonat|aktueller Abrechnungsmonat|
