@@ -7,4 +7,10 @@ To move a ticket from 'development' to 'approved for TEST' the following conditi
 - Build and Tests are running on CI/CD pass
 - Test coverage is 80%+
 - Code is reviewed by peer developer
-- Security tests are updated
+
+***
+
+- automatic penetration test shows no problems
+- deployed Sonar Cube Plugins (SpotBug, SpotSecBugs, TBD) show no critical warnings
+
+_has yet to be approved by the team_
