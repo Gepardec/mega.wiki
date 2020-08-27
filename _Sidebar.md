@@ -21,6 +21,7 @@
   * [MEGA 2.0 Kickoff](Mega-2.0-Kickoff)
   * [Bootcamp 07/20](Bootcamp-07-20)
   * [Office Day 1 - 07.08.2020](Office-Day-1)
+  * [Office Day 2 - 04.09.2020](Office-Day-2----04.09.2020)
 * Development
   * [Branches](Branches)
   * [Commits](Commits)
