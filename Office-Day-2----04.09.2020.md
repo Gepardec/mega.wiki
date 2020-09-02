@@ -1,7 +1,8 @@
 # Agenda
-* 09:15 - 10:15 | Retrospektive
-* 10:30 - 11:00 | Backlog grooming (technische Tickets reihen)
-* 11:00 - ?     | freies Arbeiten
+* 08:45 - 09:45 | Retrospektive
+* 10:00 - 10:30 | Backlog grooming (technische Tickets reihen)
+* 10:30 - 11:00 | sonstiges, was im Team zu besprechen wäre
+* 12:00 - ?     | Arbeiten im Team
 
 
 # Besprechungspunkte
