@@ -6,9 +6,10 @@
 
 
 # Besprechungspunkte
+* Produktionsstand kommt in die Testinstanz - Werden besondere Rollen benötigt?
 * Datenexport aus github (Kanban Zahlen)
 * Fachlichkeit <-> Technische Tickets (Gesamtziel erreichen)
 * Verkleinerung des Projektteams 
 
 # Sonstiges
-* Werner ist nur bis Mittag vefügbar
+* Werner ist bis Mittag verfügbar
