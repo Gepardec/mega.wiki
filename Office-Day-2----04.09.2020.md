@@ -20,6 +20,9 @@
 
 
 # Durchführung
+# Energizer
+![](img/IMG_20200904_095033.jpg)
+
 ## Fragen zur Retro
 ![](img/IMG_20200904_094935.jpg)
 ![](img/IMG_20200904_094922.jpg)
@@ -28,6 +31,6 @@
 
 ## Retro-Regeln
 ![](img/IMG_20200904_095016.jpg)
-![](img/IMG_20200904_095033.jpg)
+
 
 
