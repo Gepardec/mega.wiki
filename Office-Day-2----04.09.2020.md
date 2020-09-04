@@ -18,7 +18,7 @@
 * Die Responsveness der Darstellung wird als Qualitätskriterium in die DoD aufgenommen und nicht mehr als Story abgehandelt
 * Release-Ticket beinhalten alle To-Dos für eine konkrete Release. Sie sollten extra gekennzeichnet werden.
 
-![](img/IMG_20200904_094922.jpg | width=500)
+![](img/IMG_20200904_094922.jpg)
 
 
 ![](img/IMG_20200904_094935.jpg | width="500")
