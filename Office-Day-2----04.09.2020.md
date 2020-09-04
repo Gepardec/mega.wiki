@@ -11,5 +11,9 @@
 * Fachlichkeit <-> Technische Tickets (Gesamtziel erreichen)
 * Verkleinerung des Projektteams 
 
-# Sonstiges
-* Werner ist bis Mittag verfügbar
+# Ergebnisse
+* Wir warten mit dem Sicherheitskonzept auf Robins Genesung. SM klärt, bis wann wir mit der Umsetzung beginnen müssen, um das Thema bis 4.12. abzuwickeln.
+* CI/CD Wissen verbreiten -> Thomas wird gegen Projektende einen Workshop abhalten
+* PO soll eine Story pro Benutzergruppen-Interaktion schreiben. 
+* Die Responsveness der Darstellung wird als Qualitätskriterium in die DoD aufgenommen und nicht mehr als Story abgehandelt
+* Release-Ticket beinhalten alle To-Dos für eine konkrete Release. Sie sollten extra gekennzeichnet werden.
