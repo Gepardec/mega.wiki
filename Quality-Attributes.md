@@ -10,3 +10,7 @@
 * Maintainability - "A set of attributes that bear on the effort needed to make specified modifications."
 
 * Portability - "A set of attributes that bear on the ability of software to be transferred from one environment to another."
+
+
+
+[IEC 9126](https://en.wikipedia.org/wiki/ISO/IEC_9126)
