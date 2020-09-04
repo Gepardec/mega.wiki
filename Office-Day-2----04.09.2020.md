@@ -17,3 +17,5 @@
 * PO soll eine Story pro Benutzergruppen-Interaktion schreiben. 
 * Die Responsveness der Darstellung wird als Qualitätskriterium in die DoD aufgenommen und nicht mehr als Story abgehandelt
 * Release-Ticket beinhalten alle To-Dos für eine konkrete Release. Sie sollten extra gekennzeichnet werden.
+
+
