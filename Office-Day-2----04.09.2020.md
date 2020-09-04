@@ -19,12 +19,14 @@
 * Release-Ticket beinhalten alle To-Dos für eine konkrete Release. Sie sollten extra gekennzeichnet werden.
 
 
-
+# Durchführung
+## Fragen zur Retro
 ![](img/IMG_20200904_094935.jpg)
 ![](img/IMG_20200904_094922.jpg)
 ![](img/IMG_20200904_094944.jpg)
 ![](img/IMG_20200904_094953.jpg)
 
+##Retro-Regeln
 ![](img/IMG_20200904_095016.jpg)
 ![](img/IMG_20200904_095033.jpg)
 
