@@ -9,6 +9,7 @@
   * [Kontext](MEGA-2.0-Kontext)
   * [Stakeholder](MEGA-2.0-Stakeholder)
   * [Rahmenbedingungen](Mega-2.0-Rahmenbedingungen) 
+  * [Quality Attributes](Quality-Attributes)
   * [Team Process](Process)
   * [Team](Projektteam)
 * Meetings & Meeting Notes
