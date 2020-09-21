@@ -8,7 +8,7 @@
 * [MEGA 2.0](Mega-2.0)
   * [Kontext](MEGA-2.0-Kontext)
   * [Stakeholder](MEGA-2.0-Stakeholder)
-  * [Rahmenbedingungen](Mega-2.0-Rahmenbedingungen) 
+  * [Constraints](Mega-2.0-Constraints) 
   * [Quality Attributes](Quality-Attributes)
   * [Team Process](Process)
   * [Team](Projektteam)
