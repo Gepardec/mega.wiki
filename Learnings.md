@@ -12,6 +12,6 @@
 * Praktikanten:
    * Praktikanten haben andere Geschwindigkeit als Rest des Teams
    * Praktikanten sollten nicht alleine arbeiten müssen (Nicht dort einsetzen, wo nur ein Betreuer verfügbar)
-   * Praktikanten nur für Teilprojekte einsetzen, die nicht essentiell sind, oder an denen nachher niemand weiterarbeiten muss
+   * An Teilen die essentiell sind bzw. an denen später noch gearbeitet werden muss, sollten Praktikanten nicht alleine arbeiten (knowledge).
 * Termine:
   * Jour Fixes machen keinen Sinn mehr, wenn zu viele Teilnehmer absagen müssen, weil sie andere Arbeiten zu tun haben (der Fluch des zweitklassigen Projekts) - <TBD> einen Automatismus finden, dass ab einer gewissen Absenz die Verbleibenden den Termin verschieben können
