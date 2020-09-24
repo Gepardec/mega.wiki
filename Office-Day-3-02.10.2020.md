@@ -9,6 +9,8 @@
   * erase technical debt left from Phase 1
   * de-monopolize the CI/CD knowledge in the team
 
+  **-> are we in danger in not reaching any of these goals?**
+
 10:30 - 11:15 | Backlog Grooming / Story Workshop
 
   * https://github.com/Gepardec/mega/issues/188
@@ -16,4 +18,4 @@
   * https://github.com/Gepardec/mega/issues/190
   * https://github.com/Gepardec/mega/issues/191
 
-* What else does the PM 
+  * What else do we need to be able to replace the spreadsheet
