@@ -23,6 +23,7 @@
   * [Bootcamp 07/20](Bootcamp-07-20)
   * [Office Day 1 - 07.08.2020](Office-Day-1)
   * [Office Day 2 - 04.09.2020](Office-Day-2----04.09.2020)
+  * [Office Day 3 - 02.10.2020](Office-Day-3----02.10.2020)
 * Development
   * [Branches](Branches)
   * [Commits](Commits)
