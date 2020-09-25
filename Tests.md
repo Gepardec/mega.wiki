@@ -2,4 +2,4 @@
 
 ## Zeiten
 
-![](img/IMG_20200904_095033.jpg)
+![](img/MEGA_Testszenarien.jpg)
