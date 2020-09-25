@@ -18,3 +18,6 @@
   * https://github.com/Gepardec/mega/issues/190
   * https://github.com/Gepardec/mega/issues/191
   * What else do we need to be able to replace the spreadsheet?
+
+Other topics:
+  * Offboarding Mario - are all his tasks in able hands?
