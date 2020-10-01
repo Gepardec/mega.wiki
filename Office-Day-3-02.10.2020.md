@@ -1,5 +1,9 @@
 # Agenda
 
+* Stats
+  * https://docs.google.com/spreadsheets/d/1OR3iDo3-vdYKwjlZhVNo-8sYShqaZ5eQboHg07XLVjQ/edit#gid=0
+  * https://docs.google.com/spreadsheets/d/1XGzFLe6ShUfZwdjD2b0Qni9AOXrxdyAJudwQQTkDsJc/edit#gid=1321412508
+
 * Comparison goals / status quo - what will be done by dec 4th?
   * Replace the spreadsheet with a web application
   * Analyze and optimize the steps in the process and the communication within
