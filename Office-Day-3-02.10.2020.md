@@ -13,8 +13,8 @@
 --> This will stand or fall with Robins status
   * migrate MEGA to a new OpenShift provider
 --> This process cannot be influenced by us - we should drop this goal
-  * _erase technical debt left from Phase 1_
-  * de-monopolize the CI/CD knowledge in the team
+  * _erase technical debt left from Phase 1 --> We have already reached this goal_
+  * de-monopolize the CI/CD knowledge in the team --> mini workshop by Thomas in Nov/Dec
 
   **-> are we in danger of not reaching any of these goals?**
 
