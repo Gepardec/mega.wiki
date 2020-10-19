@@ -11,7 +11,7 @@
   * [Constraints](Mega-2.0-Constraints) 
   * [Quality Attributes](Quality-Attributes)
   * [Team Process](Process)
-  * [Team](Projektteam)
+  * [Team](Project-Team)
 * Meetings & Meeting Notes
   * [Kickoff  - 09.08.2019](Kickoff)
   * [Sprint 1 - 13.08.2019](Sprint-1)
