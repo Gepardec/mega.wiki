@@ -38,4 +38,12 @@ hin(1h A: Linz -> Wien)
 arbeitszeit (AO: inland)
 rück(1h Portugal: Wien -> Linz) --> nok  (Note: hinreise muss mit rückreise und den zugehörigen arbeitsort bei den arbeitszeiten übereinstimmen)
 
+
+hin(1h A: Linz -> Wien)
+arbeitszeit (AO: inland)
+rück(1h A: Wien -> Linz)
+arbeitszeit (AO: erste tätigkeitsstätte) --> ok
+xxxxx
+
+
 ![](img/MEGA_Testszenarien.jpg)
